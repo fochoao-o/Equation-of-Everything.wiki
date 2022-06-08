@@ -9,7 +9,7 @@ I have done advance by using the simpler kinds of things, You can do it like thi
 
 (4/2)-6=
 
- y+   x+
+ y+   x-
 
 (4/2)+6=
 
